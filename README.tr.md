@@ -7,17 +7,27 @@
   &nbsp; · &nbsp; <a href="https://github.com/alikorogluts/alikorogluts/blob/main/README.md"><strong>English</strong></a>
 </p>
 
-**ASP.NET Core** ile API’ler ve gerçek zamanlı uygulamalar geliştiriyorum. Web ve mobil istemcileri C# ve Python ile yazdığım servislere bağlıyorum.
+Uzmanlık alanım **.NET ile backend geliştirme**. C# ve ASP.NET Core ile REST API’leri geliştiriyor, Entity Framework Core ile veri modelleri oluşturuyorum. Anlık bildirimler için SignalR, arka plan işleri için RabbitMQ kullanıyorum.
 
 ## Seçili projeler
 
 [![API build](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)
 
-### [TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI) · Deepfake tespiti
+### [GRIT](https://www.grit.com.tr/) · Yayındaki müşteri projesi
 
-Bitirme projemde görsel yükleme ve analiz işlemlerini ayırdım. RabbitMQ üzerinden görev alan [Python servisi](https://github.com/alikorogluts/deepfake-python-worker) üst verileri, sıkıştırma izlerini, frekans örüntülerini ve model tahminlerini değerlendiriyor. Sonuçlar [web uygulamasında](https://github.com/alikorogluts/DeepSecure-DeepFake--Web) görüntüleniyor.
+GRİT Coğrafi Risk’in Türkçe ve İngilizce kurumsal sitesini tasarlayıp geliştirdim. Ürün kataloğunu ve haberler bölümünü ASP.NET Core MVC ve EF Core ile hazırladım. Dile göre yönlendirme, SEO ve KVKK aydınlatma sayfaları üzerinde çalıştım.
+
+[Canlı site](https://www.grit.com.tr/) · [.NET kaynak kodu](https://github.com/alikorogluts/GRIT.Web)
+
+### [TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI) · Yapay zekâ üretimi görsellerin tespiti
+
+Bitirme projemde Flutter ve [Next.js](https://github.com/alikorogluts/DeepSecure-DeepFake--Web) istemcilerinden görsel alan bir **.NET 9 Web API** geliştirdim. RabbitMQ analiz görevlerini [Python servisine](https://github.com/alikorogluts/deepfake-python-worker) iletiyor, API sonuçları PostgreSQL’e kaydediyor. İnce ayar yaptığım Swin Transformer V2 Tiny modeli **projenin test kümesinde %98,88 doğruluk** sağladı.
 
 ![API → RabbitMQ → Python](./assets/pipeline.gif)
+
+### Diğer .NET projeleri
+
+[**Attendance System**](https://github.com/alikorogluts/attendance-system) ile Flutter ve ASP.NET Core kullanarak ders ve yoklama takibi geliştirdim. [**MiniStock**](https://github.com/alikorogluts/MiniStock) projesinde stok ve sipariş yönetimi için ASP.NET MVC 5 ve EF6 kullandım.
 
 ### [Salon TV](https://github.com/alikorogluts/salon-tv) · Samsung TV için kumanda
 
@@ -35,8 +45,6 @@ Televizyonum açıldığında yaklaşık 30 saniye boyunca yavaş çalışıyord
 ### [Portfolio & CMS](https://github.com/alikorogluts/portfolio-alikoroglu)
 
 Next.js ile geliştirdiğim yönetim panelinden projelerimi yayımlıyor ve görselleri yönetiyorum. PostgreSQL sorguları için Prisma kullanıyorum.
-
-[**Attendance System**](https://github.com/alikorogluts/attendance-system) ile Flutter ve ASP.NET Core kullanarak ders ve yoklama takibi geliştirdim. [**MiniStock**](https://github.com/alikorogluts/MiniStock) projesinde stok ve sipariş yönetimi için ASP.NET MVC 5 ve EF6 kullandım.
 
 ## Kullandığım teknolojiler
 
