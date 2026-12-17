@@ -18,7 +18,7 @@ I specialize in **.NET backend development**. I build REST APIs with C# and ASP.
 
 ## Selected projects
 
-[![API build](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)
+[![API build](https://github.com/alikorogluts/truvalens-api/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/truvalens-api/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/truvalens-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/truvalens-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)
 
 ### [GRIT](https://www.grit.com.tr/) · Live client project
 
@@ -26,15 +26,15 @@ I designed and built the Turkish and English website for GRIT Geographic Risk. I
 
 [Visit the live site](https://www.grit.com.tr/) · [Explore the .NET code](https://github.com/alikorogluts/GRIT.Web)
 
-### [TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI) · AI-generated image detection
+### [TruvaLens](https://github.com/alikorogluts/truvalens-api) · AI-generated image detection
 
-For my graduation project, I built a **.NET 9 Web API** that accepts images from Flutter and [Next.js](https://github.com/alikorogluts/DeepSecure-DeepFake--Web). RabbitMQ sends jobs to a [Python worker](https://github.com/alikorogluts/deepfake-python-worker), and the API stores results in PostgreSQL. The Swin Transformer V2 Tiny model I fine-tuned achieved **98.88% accuracy on the project test set**.
+For my graduation project, I built a **.NET 9 Web API** that accepts images from Flutter and [Next.js](https://github.com/alikorogluts/truvalens-web). RabbitMQ sends jobs to a [Python worker](https://github.com/alikorogluts/truvalens-worker), and the API stores results in PostgreSQL. The Swin Transformer V2 Tiny model I fine-tuned achieved **98.88% accuracy on the project test set**.
 
 ![API → RabbitMQ → Python](./assets/pipeline.gif)
 
 ### More .NET projects
 
-[**Attendance System**](https://github.com/alikorogluts/attendance-system) uses Flutter and ASP.NET Core to manage lessons and attendance. [**MiniStock**](https://github.com/alikorogluts/MiniStock) handles stock and orders with ASP.NET MVC 5 and EF6.
+[**Attendance System**](https://github.com/alikorogluts/attendance-system) pairs Flutter with ASP.NET Core 10. The API verifies email codes and restricts roster changes to the teacher who owns the class. [**MiniStock**](https://github.com/alikorogluts/MiniStock) handles stock and orders with ASP.NET MVC 5 and EF6.
 
 ### [Salon TV](https://github.com/alikorogluts/salon-tv) · A remote for an older Samsung TV
 

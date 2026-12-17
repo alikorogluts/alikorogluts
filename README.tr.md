@@ -18,7 +18,7 @@ Uzmanlık alanım **.NET ile backend geliştirme**. C# ve ASP.NET Core ile REST 
 
 ## Seçili projeler
 
-[![API build](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)
+[![API build](https://github.com/alikorogluts/truvalens-api/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/truvalens-api/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/truvalens-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/truvalens-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)
 
 ### [GRIT](https://www.grit.com.tr/) · Yayındaki müşteri projesi
 
@@ -26,15 +26,15 @@ GRİT Coğrafi Risk’in Türkçe ve İngilizce kurumsal sitesini tasarlayıp ge
 
 [Canlı site](https://www.grit.com.tr/) · [.NET kaynak kodu](https://github.com/alikorogluts/GRIT.Web)
 
-### [TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI) · Yapay zekâ üretimi görsellerin tespiti
+### [TruvaLens](https://github.com/alikorogluts/truvalens-api) · Yapay zekâ üretimi görsellerin tespiti
 
-Bitirme projemde Flutter ve [Next.js](https://github.com/alikorogluts/DeepSecure-DeepFake--Web) istemcilerinden görsel alan bir **.NET 9 Web API** geliştirdim. RabbitMQ analiz görevlerini [Python servisine](https://github.com/alikorogluts/deepfake-python-worker) iletiyor, API sonuçları PostgreSQL’e kaydediyor. İnce ayar yaptığım Swin Transformer V2 Tiny modeli **projenin test kümesinde %98,88 doğruluk** sağladı.
+Bitirme projemde Flutter ve [Next.js](https://github.com/alikorogluts/truvalens-web) istemcilerinden görsel alan bir **.NET 9 Web API** geliştirdim. RabbitMQ analiz görevlerini [Python servisine](https://github.com/alikorogluts/truvalens-worker) iletiyor, API sonuçları PostgreSQL’e kaydediyor. İnce ayar yaptığım Swin Transformer V2 Tiny modeli **projenin test kümesinde %98,88 doğruluk** sağladı.
 
 ![API → RabbitMQ → Python](./assets/pipeline.gif)
 
 ### Diğer .NET projeleri
 
-[**Attendance System**](https://github.com/alikorogluts/attendance-system) ile Flutter ve ASP.NET Core kullanarak ders ve yoklama takibi geliştirdim. [**MiniStock**](https://github.com/alikorogluts/MiniStock) projesinde stok ve sipariş yönetimi için ASP.NET MVC 5 ve EF6 kullandım.
+[**Attendance System**](https://github.com/alikorogluts/attendance-system) için Flutter ve ASP.NET Core 10 kullandım. API, e-posta doğrulama kodunu kontrol eder ve yoklama değişikliklerini dersin öğretmeniyle sınırlar. [**MiniStock**](https://github.com/alikorogluts/MiniStock) projesinde stok ve sipariş yönetimi için ASP.NET MVC 5 ve EF6 kullandım.
 
 ### [Salon TV](https://github.com/alikorogluts/salon-tv) · Samsung TV için kumanda
 
