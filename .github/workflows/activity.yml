@@ -1,0 +1,37 @@
+name: Refresh contribution snake
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/activity.yml'
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: contribution-snake
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/activity.svg?color_snake=#dc5537&color_dots=#e7edf4,#a1e1d7,#45b5ab,#197c82,#154657
+            assets/activity-dark.svg?color_snake=#ffab80&color_dots=#1c293b,#17495b,#22797e,#46b9aa,#85f2d8
+      - name: Publish changed images
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/activity.svg assets/activity-dark.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh contribution artwork'
+          git pull --rebase origin main
+          git push origin HEAD:main
