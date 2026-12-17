@@ -1,4 +1,4 @@
-name: Refresh contribution snake
+name: Refresh profile graphics
 on:
   schedule:
     - cron: '23 2 * * *'
@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - '.github/workflows/activity.yml'
+      - 'scripts/stats.py'
     branches: [main]
 
 permissions:
@@ -25,12 +26,13 @@ jobs:
           outputs: |
             assets/activity.svg?color_snake=#dc5537&color_dots=#e7edf4,#a1e1d7,#45b5ab,#197c82,#154657
             assets/activity-dark.svg?color_snake=#ffab80&color_dots=#1c293b,#17495b,#22797e,#46b9aa,#85f2d8
+      - run: python3 scripts/stats.py
       - name: Publish changed images
         run: |
           set -eu
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/activity.svg assets/activity-dark.svg
+          git add assets/activity.svg assets/activity-dark.svg assets/stats.svg assets/stats-tr.svg
           git diff --cached --quiet && exit 0
           git commit -m 'Refresh contribution artwork'
           git pull --rebase origin main

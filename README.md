@@ -4,20 +4,39 @@
   <a href="https://alikoroglu.vercel.app"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/alikorogluts/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/alikorogluts?tab=repositories"><strong>Repositories ↗</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/alikorogluts/alikorogluts/blob/main/README.tr.md"><strong>Türkçe</strong></a>
 </p>
 
-I build **ASP.NET Core APIs** and the apps that use them. My graduation project connects a .NET API to a Python image analysis worker. My latest project started with a smaller problem at home — a TV that took half a minute to respond.
+I build **ASP.NET Core APIs** and real-time applications. My projects connect web and mobile clients to services written in C# and Python.
 
 ## Selected projects
 
-**[TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI)** &nbsp; · &nbsp; Deepfake detection<br>
-The API queues images with RabbitMQ so clients can submit a job without waiting for four detection methods to finish. The [Python worker](https://github.com/alikorogluts/deepfake-python-worker) sends the results back for the [web app](https://github.com/alikorogluts/DeepSecure-DeepFake--Web) to display.
+[![API build](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)
 
-**[Salon TV](https://github.com/alikorogluts/salon-tv)** &nbsp; · &nbsp; TV launcher and phone remote<br>
-I built a lightweight home screen for an older Samsung TV. A phone on the same Wi-Fi network can send commands directly over WebSockets, even when my laptop is off.
+### [TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI) · Deepfake detection
 
-**[Portfolio & CMS](https://github.com/alikorogluts/portfolio-alikoroglu)** &nbsp; · &nbsp; Project publishing<br>
-I use a Next.js admin panel to publish projects, manage images and read messages. Prisma handles the PostgreSQL queries.
+For my graduation project, I separated image uploads from analysis. RabbitMQ delivers each job to a [Python worker](https://github.com/alikorogluts/deepfake-python-worker) that checks metadata, compression artifacts, frequency patterns and model predictions. The [web app](https://github.com/alikorogluts/DeepSecure-DeepFake--Web) displays the results.
+
+![API → RabbitMQ → Python](./assets/pipeline.gif)
+
+### [Salon TV](https://github.com/alikorogluts/salon-tv) · A remote for an older Samsung TV
+
+My TV took nearly 30 seconds to respond after startup. I built a Tizen launcher and a phone remote that sends commands directly over the local network using WebSockets.
+
+<details>
+<summary>View the Salon TV cover and portfolio screenshot</summary>
+
+[![Salon TV](./assets/salon.svg)](https://github.com/alikorogluts/salon-tv)
+
+[![Portfolio & CMS](https://raw.githubusercontent.com/alikorogluts/portfolio-alikoroglu/main/docs/screenshots/public-portfolio.png)](https://github.com/alikorogluts/portfolio-alikoroglu)
+
+</details>
+
+### [Portfolio & CMS](https://github.com/alikorogluts/portfolio-alikoroglu)
+
+I use a Next.js admin panel to publish projects and manage media. Prisma handles PostgreSQL queries.
+
+[**Attendance System**](https://github.com/alikorogluts/attendance-system) uses Flutter and ASP.NET Core to manage lessons and attendance. [**MiniStock**](https://github.com/alikorogluts/MiniStock) handles stock and orders with ASP.NET MVC 5 and EF6.
 
 ## Tools I use
 
@@ -33,7 +52,9 @@ I use a Next.js admin panel to publish projects, manage images and read messages
   <img src="./assets/icons/flutter.svg" width="36" height="36" alt="Flutter" title="Flutter">
 </p>
 
-## Contribution trail
+## GitHub activity
+
+![Public projects by primary language, excluding forks and this profile](./assets/stats.svg)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alikorogluts/alikorogluts/main/assets/activity-dark.svg">
