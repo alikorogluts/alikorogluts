@@ -1,27 +1,41 @@
-<img width="100%" src="./assets/black-sea.gif" alt="Ali Köroğlu · C# and .NET backend developer in Trabzon, Türkiye. A lighthouse overlooks the Black Sea at dusk.">
+<img width="100%" src="./assets/black-sea.gif" alt="Ali Köroğlu · C# and .NET backend developer. A sailboat passes a lighthouse at sunset.">
 
-[**Portfolio ↗**](https://alikoroglu.vercel.app) &nbsp; · &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/alikorogluts/) &nbsp; · &nbsp; [**Repositories ↗**](https://github.com/alikorogluts?tab=repositories)
+<p align="center">
+  <a href="https://alikoroglu.vercel.app"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/alikorogluts/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/alikorogluts?tab=repositories"><strong>Repositories ↗</strong></a>
+</p>
 
-I’m a computer engineering graduate building APIs with **C# and ASP.NET Core**. I like working on the parts of an app that span multiple systems, from sending images to a Python worker to turning a phone into a remote for my TV.
+I build **ASP.NET Core APIs** and the apps that use them. My graduation project connects a .NET API to a Python image analysis worker. My latest project started with a smaller problem at home — a TV that took half a minute to respond.
 
 ## Selected projects
 
-### [TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI) &nbsp; / &nbsp; Deepfake detection
+**[TruvaLens](https://github.com/alikorogluts/DeepFake-.NET-WebAPI)** &nbsp; · &nbsp; Deepfake detection<br>
+The API queues images with RabbitMQ so clients can submit a job without waiting for four detection methods to finish. The [Python worker](https://github.com/alikorogluts/deepfake-python-worker) sends the results back for the [web app](https://github.com/alikorogluts/DeepSecure-DeepFake--Web) to display.
 
-For my graduation project, I separated image analysis from the HTTP request. The .NET API queues a job through RabbitMQ, and a Python worker runs four analyses and sends the results back.
+**[Salon TV](https://github.com/alikorogluts/salon-tv)** &nbsp; · &nbsp; TV launcher and phone remote<br>
+I built a lightweight home screen for an older Samsung TV. A phone on the same Wi-Fi network can send commands directly over WebSockets, even when my laptop is off.
 
-[Explore the API](https://github.com/alikorogluts/DeepFake-.NET-WebAPI) &nbsp; · &nbsp; [Python worker](https://github.com/alikorogluts/deepfake-python-worker) &nbsp; · &nbsp; [Web interface](https://github.com/alikorogluts/DeepSecure-DeepFake--Web)
-
-### [Salon TV](https://github.com/alikorogluts/salon-tv) &nbsp; / &nbsp; A second life for an older TV
-
-My Samsung TV was slow to navigate, so I built a lightweight launcher for Tizen 2.4. The remote connects over the home network using WebSockets. Once saved, it can open on a phone without a Mac running.
-
-### [Portfolio & CMS](https://github.com/alikorogluts/portfolio-alikoroglu) &nbsp; / &nbsp; Publishing my work
-
-I built a Next.js site with an admin panel so I can publish projects, update images and manage messages without editing the source. Prisma connects the app to PostgreSQL.
+**[Portfolio & CMS](https://github.com/alikorogluts/portfolio-alikoroglu)** &nbsp; · &nbsp; Project publishing<br>
+I use a Next.js admin panel to publish projects, manage images and read messages. Prisma handles the PostgreSQL queries.
 
 ## Tools I use
 
-**Backend** &nbsp; C# · ASP.NET Core · Entity Framework Core · SignalR<br>
-**Data & messaging** &nbsp; PostgreSQL · SQL Server · RabbitMQ<br>
-**Web & mobile** &nbsp; TypeScript · React · Next.js · Flutter
+<p>
+  <img src="./assets/icons/csharp.svg" width="36" height="36" alt="C#" title="C#"> &nbsp;
+  <img src="./assets/icons/dotnetcore.svg" width="36" height="36" alt=".NET" title=".NET"> &nbsp;
+  <img src="./assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"> &nbsp;
+  <img src="./assets/icons/rabbitmq.svg" width="36" height="36" alt="RabbitMQ" title="RabbitMQ"> &nbsp;
+  <img src="./assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker"> &nbsp;
+  <img src="./assets/icons/python.svg" width="36" height="36" alt="Python" title="Python"> &nbsp;
+  <img src="./assets/icons/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript"> &nbsp;
+  <img src="./assets/icons/react.svg" width="36" height="36" alt="React" title="React"> &nbsp;
+  <img src="./assets/icons/flutter.svg" width="36" height="36" alt="Flutter" title="Flutter">
+</p>
+
+## Contribution trail
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alikorogluts/alikorogluts/main/assets/activity-dark.svg">
+  <img width="100%" alt="A coral snake follows my GitHub contributions over the past year." src="./assets/activity.svg">
+</picture>
