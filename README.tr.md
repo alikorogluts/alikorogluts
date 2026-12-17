@@ -9,6 +9,13 @@
 
 Uzmanlık alanım **.NET ile backend geliştirme**. C# ve ASP.NET Core ile REST API’leri geliştiriyor, Entity Framework Core ile veri modelleri oluşturuyorum. Anlık bildirimler için SignalR, arka plan işleri için RabbitMQ kullanıyorum.
 
+## Deneyim
+
+- **Ziraat Teknoloji · Yazılım stajyeri** (Temmuz–Ağustos 2025) — Anlık mesajlaşma, dosya paylaşımı ve kullanıcı yönetimi için React ve TypeScript ile geliştirdiğim arayüzü .NET Web API ile entegre ettim.
+- **Türkiye Halkbank · Yazılım stajyeri** (Ağustos–Eylül 2024) — Çalışanların anonim öneri gönderebildiği, ekip liderlerinin de önerileri değerlendirebildiği bir platform geliştirdim. ASP.NET Core MVC, SignalR, Entity Framework ve SQL Server kullandım.
+
+**TEKNOFEST 2024 · Türkiye 6’ncılığı** — Altı kişilik ekibimizle drone tabanlı kaya düşmesi erken uyarı sistemi geliştirdik. Bir ekip arkadaşımla birlikte web arayüzünü, bulut iletişim panelini ve SignalR ile anlık uyarıları hazırladım.
+
 ## Seçili projeler
 
 [![API build](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)

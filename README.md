@@ -9,6 +9,13 @@
 
 I specialize in **.NET backend development**. I build REST APIs with C# and ASP.NET Core, model data with Entity Framework Core, and use SignalR for live updates and RabbitMQ for background jobs.
 
+## Experience
+
+- **Ziraat Technology · Software Engineering Intern** (Jul–Aug 2025) — I integrated a .NET Web API with a React and TypeScript client for real-time messaging, file sharing and user management.
+- **Türkiye Halkbank · Software Engineering Intern** (Aug–Sep 2024) — I helped build an anonymous employee suggestion platform with ASP.NET Core MVC, SignalR, Entity Framework and SQL Server. Team leads could review submissions without seeing the author’s name.
+
+**TEKNOFEST 2024 · 6th in Türkiye** — Our six-person team built a drone-based rockfall warning system. A teammate and I developed the web interface, cloud communication panel and real-time SignalR alerts.
+
 ## Selected projects
 
 [![API build](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/DeepFake-.NET-WebAPI/actions/workflows/ci.yml) [![Worker tests](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/deepfake-python-worker/actions/workflows/ci.yml) [![TV tests](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml/badge.svg)](https://github.com/alikorogluts/salon-tv/actions/workflows/ci.yml)
