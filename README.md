@@ -24,7 +24,7 @@ I specialize in **.NET backend development**. I build REST APIs with C# and ASP.
 
 I designed and built the Turkish and English website for GRIT Geographic Risk. I used ASP.NET Core MVC and EF Core for the product catalog and news sections, and implemented language-specific routing, SEO and privacy notices.
 
-[Visit the live site](https://www.grit.com.tr/) · [Explore the .NET code](https://github.com/alikorogluts/GRIT.Web)
+[Visit the live site](https://www.grit.com.tr/) · [Explore the .NET code](https://github.com/alikorogluts/grit-corporate-web)
 
 ### [TruvaLens](https://github.com/alikorogluts/truvalens-api) · AI-generated image detection
 
@@ -32,9 +32,20 @@ For my graduation project, I built a **.NET 9 Web API** that accepts images from
 
 ![API → RabbitMQ → Python](./assets/pipeline.gif)
 
+### [Fast Chat](https://github.com/alikorogluts/fast-chat) · Real-time messaging
+
+A full-stack messaging application with a React and TypeScript client, ASP.NET Core Web API, SignalR and SQL Server. It includes live conversations, file sharing, account verification and moderation.
+
+[Visit the live application](https://fastchat.runasp.net) · [Explore the source](https://github.com/alikorogluts/fast-chat)
+
 ### More .NET projects
 
-[**Attendance System**](https://github.com/alikorogluts/attendance-system) pairs Flutter with ASP.NET Core 10. The API verifies email codes and restricts roster changes to the teacher who owns the class. [**MiniStock**](https://github.com/alikorogluts/MiniStock) handles stock and orders with ASP.NET MVC 5 and EF6.
+| Project | Technology | Focus |
+| --- | --- | --- |
+| [Attendance System](https://github.com/alikorogluts/attendance-system) | ASP.NET Core 6/9, Flutter, EF Core, SQL Server | Academic attendance, enrollment, reporting and password recovery (historical project) |
+| [Cafe Management Web](https://github.com/alikorogluts/cafe-management-web) | ASP.NET Core MVC 6, ADO.NET, SQL Server | Ingredients, recipe costing and café management |
+| [Cafe Management Desktop](https://github.com/alikorogluts/cafe-management-desktop) | C#, Windows Forms, .NET Framework 4.7.2 | Desktop inventory and recipe management |
+| [MiniStock](https://github.com/alikorogluts/mini-stock) | ASP.NET MVC 5, EF6, SQL Server | Stock and order management |
 
 ### [Salon TV](https://github.com/alikorogluts/salon-tv) · A remote for an older Samsung TV
 
@@ -69,7 +80,7 @@ I use a Next.js admin panel to publish projects and manage media. Prisma handles
 
 ## GitHub activity
 
-![Public projects by primary language, excluding forks and this profile](./assets/stats.svg)
+![Public projects by primary language, including archives and excluding forks and this profile](./assets/stats.svg)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alikorogluts/alikorogluts/main/assets/activity-dark.svg">
