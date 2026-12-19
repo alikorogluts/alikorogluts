@@ -24,7 +24,7 @@ Uzmanlık alanım **.NET ile backend geliştirme**. C# ve ASP.NET Core ile REST 
 
 GRİT Coğrafi Risk’in Türkçe ve İngilizce kurumsal sitesini tasarlayıp geliştirdim. Ürün kataloğunu ve haberler bölümünü ASP.NET Core MVC ve EF Core ile hazırladım. Dile göre yönlendirme, SEO ve KVKK aydınlatma sayfaları üzerinde çalıştım.
 
-[Canlı site](https://www.grit.com.tr/) · [.NET kaynak kodu](https://github.com/alikorogluts/GRIT.Web)
+[Canlı site](https://www.grit.com.tr/) · [.NET kaynak kodu](https://github.com/alikorogluts/grit-corporate-web)
 
 ### [TruvaLens](https://github.com/alikorogluts/truvalens-api) · Yapay zekâ üretimi görsellerin tespiti
 
@@ -32,9 +32,20 @@ Bitirme projemde Flutter ve [Next.js](https://github.com/alikorogluts/truvalens-
 
 ![API → RabbitMQ → Python](./assets/pipeline.gif)
 
+### [Fast Chat](https://github.com/alikorogluts/fast-chat) · Gerçek zamanlı mesajlaşma
+
+React ve TypeScript istemcisi, ASP.NET Core Web API, SignalR ve SQL Server ile hazırlanan uçtan uca mesajlaşma uygulaması. Anlık görüşmeler, dosya paylaşımı, hesap doğrulama ve moderasyon özellikleri bulunuyor.
+
+[Canlı uygulamayı aç](https://fastchat.runasp.net) · [Kaynak kodu incele](https://github.com/alikorogluts/fast-chat)
+
 ### Diğer .NET projeleri
 
-[**Attendance System**](https://github.com/alikorogluts/attendance-system) için Flutter ve ASP.NET Core 10 kullandım. API, e-posta doğrulama kodunu kontrol eder ve yoklama değişikliklerini dersin öğretmeniyle sınırlar. [**MiniStock**](https://github.com/alikorogluts/MiniStock) projesinde stok ve sipariş yönetimi için ASP.NET MVC 5 ve EF6 kullandım.
+| Proje | Teknoloji | Kapsam |
+| --- | --- | --- |
+| [Attendance System](https://github.com/alikorogluts/attendance-system) | ASP.NET Core 6/9, Flutter, EF Core, SQL Server | Akademik yoklama, ders kaydı, raporlama ve parola sıfırlama (arşiv projesi) |
+| [Cafe Management Web](https://github.com/alikorogluts/cafe-management-web) | ASP.NET Core MVC 6, ADO.NET, SQL Server | Ürün, tarif maliyeti ve kafe yönetimi |
+| [Cafe Management Desktop](https://github.com/alikorogluts/cafe-management-desktop) | C#, Windows Forms, .NET Framework 4.7.2 | Masaüstü stok ve tarif yönetimi |
+| [MiniStock](https://github.com/alikorogluts/mini-stock) | ASP.NET MVC 5, EF6, SQL Server | Stok ve sipariş yönetimi |
 
 ### [Salon TV](https://github.com/alikorogluts/salon-tv) · Samsung TV için kumanda
 
@@ -69,7 +80,7 @@ Next.js ile geliştirdiğim yönetim panelinden projelerimi yayımlıyor ve gör
 
 ## GitHub etkinliği
 
-![Fork ve profil depoları hariç ana dile göre açık projeler](./assets/stats-tr.svg)
+![Arşivler dahil, fork ve profil depoları hariç ana dile göre açık projeler](./assets/stats-tr.svg)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alikorogluts/alikorogluts/main/assets/activity-dark.svg">
