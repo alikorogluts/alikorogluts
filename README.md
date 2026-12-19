@@ -46,6 +46,7 @@ A full-stack messaging application with a React and TypeScript client, ASP.NET C
 | [Cafe Management Web](https://github.com/alikorogluts/cafe-management-web) | ASP.NET Core MVC 6, ADO.NET, SQL Server | Ingredients, recipe costing and café management |
 | [Cafe Management Desktop](https://github.com/alikorogluts/cafe-management-desktop) | C#, Windows Forms, .NET Framework 4.7.2 | Desktop inventory and recipe management |
 | [MiniStock](https://github.com/alikorogluts/mini-stock) | ASP.NET MVC 5, EF6, SQL Server | Stock and order management |
+| [Weather Dashboard](https://github.com/alikorogluts/weather-dashboard) | ASP.NET Core 9, React, TypeScript, Selenium | Unified weather API with React and MVC interfaces |
 
 ### [Salon TV](https://github.com/alikorogluts/salon-tv) · A remote for an older Samsung TV
 
